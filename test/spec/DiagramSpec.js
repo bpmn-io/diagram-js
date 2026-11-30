@@ -1,6 +1,9 @@
 import { expect } from 'chai';
 
+import { Injector } from 'didi';
+
 import Diagram from '../../lib/Diagram.js';
+import EventBus from '../../lib/core/EventBus.js';
 
 
 describe('Diagram', function() {
@@ -28,6 +31,84 @@ describe('Diagram', function() {
           height: 500
         }
       });
+    });
+
+
+    it('should expose services during eager initialization', function() {
+
+      // given
+      var diagram = Object.create(Diagram.prototype);
+      var lifecycle = [];
+
+      function Listener(diagram) {
+        var eventBus = diagram.get('eventBus');
+
+        diagram.invoke([ 'eventBus', function(injectedEventBus) {
+          expect(injectedEventBus).to.equal(eventBus);
+        } ]);
+
+        eventBus.on('diagram.init', function() {
+          lifecycle.push('diagram.init');
+        });
+
+        lifecycle.push('listener.initialized');
+      }
+
+      // when
+      Diagram.call(diagram, {
+        canvas: {
+          container: container
+        },
+        modules: [
+          {
+            __init__: [
+              'listener',
+              function() {
+                lifecycle.push('modules.initialized');
+              }
+            ],
+            diagram: [ 'value', diagram ],
+            listener: [ 'type', Listener ]
+          }
+        ]
+      });
+
+      // then
+      expect(lifecycle).to.eql([
+        'listener.initialized',
+        'modules.initialized',
+        'diagram.init'
+      ]);
+    });
+
+
+    it('should leave supplied injector initialization to the caller', function() {
+
+      // given
+      var initialized = false;
+      var injector = new Injector([
+        {
+          __init__: [
+            function() {
+              initialized = true;
+            }
+          ],
+          eventBus: [ 'type', EventBus ]
+        }
+      ]);
+
+      // when
+      var diagram = new Diagram({}, injector);
+
+      // then
+      expect(initialized).to.be.false;
+      expect(diagram.get('eventBus')).to.equal(injector.get('eventBus'));
+
+      // when
+      injector.init();
+
+      // then
+      expect(initialized).to.be.true;
     });
 
 
