@@ -6,3 +6,8 @@ export type {
   ConnectionLike,
   LabelLike
 } from '../model/Types.js';
+
+export type {
+  Injector,
+  ModuleDeclaration
+} from 'didi';
