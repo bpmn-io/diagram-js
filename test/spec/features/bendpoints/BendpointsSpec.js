@@ -329,6 +329,27 @@ describe('features/bendpoints', function() {
       ));
 
 
+      it('should activate parallel move for a near-vertical segment', inject(
+        function(dragging, eventBus, modeling) {
+
+          // given
+          modeling.updateWaypoints(connection, [
+            { x: 367.5, y: 120 },
+            { x: 370, y: 260 }
+          ]);
+
+          // when
+          eventBus.fire('element.mousedown', {
+            element: connection,
+            originalEvent: canvasEvent({ x: 369, y: 190 })
+          });
+
+          // then
+          expect(dragging.context().prefix).to.eql('connectionSegment.move');
+        }
+      ));
+
+
       it('should NOT activate parallel move if blocked', inject(
         function(dragging, eventBus, elementRegistry) {
 
