@@ -1,6 +1,6 @@
 import { expect } from 'chai';
 
-import { stub } from 'sinon';
+import { restore, stub } from 'sinon';
 
 import {
   assign,
@@ -674,6 +674,8 @@ describe('util - Text', function() {
 
   describe('#getDimensions', function() {
 
+    afterEach(restore);
+
     function measure(label) {
       return textUtil.getDimensions(label, { box: { width: 10000, height: 100 } }).width;
     }
@@ -716,7 +718,7 @@ describe('util - Text', function() {
       // given
       var label = ' '.repeat(16384) + 'x';
       var replace = String.prototype.replace;
-      var replaceStub = stub(String.prototype, 'replace').callsFake(function(pattern, replacement) {
+      stub(String.prototype, 'replace').callsFake(function(pattern, replacement) {
 
         // Fail before a backtracking regex can block the test runner.
         if (this.toString() === label && pattern instanceof RegExp) {
@@ -726,15 +728,8 @@ describe('util - Text', function() {
         return replace.call(this, pattern, replacement);
       });
 
-      var layout;
-
-      try {
-
-        // when
-        layout = textUtil.layoutText(label, { box: { width: 1000000, height: 100 } });
-      } finally {
-        replaceStub.restore();
-      }
+      // when
+      var layout = textUtil.layoutText(label, { box: { width: 1000000, height: 100 } });
 
       // then
       expect(layout.element.textContent).to.equal(label);
