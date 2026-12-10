@@ -28,6 +28,7 @@ const TEST_IMAGE_URL = `data:image/svg+xml;utf8,${
 
 
 describe('features/popup-menu - <PopupMenuHeader>', function() {
+
   let container;
 
   beforeEach(function() {

@@ -54,6 +54,7 @@ describe('features/snapping - Snapping', function() {
       });
     });
 
+
     it('should snap event', inject(function(snapping) {
 
       // given

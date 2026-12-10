@@ -404,6 +404,7 @@ describe('util - Text', function() {
 
         expect(text.getBBox().height).to.be.above(50);
       });
+
     });
 
 
@@ -545,6 +546,7 @@ describe('util - Text', function() {
         expect(text).to.exist;
         expect(toFitBBox(text, { x: 0, y: -25, width: 100, height: 150 })).to.be.true;
       });
+
     });
 
 
@@ -816,6 +818,7 @@ describe('util - Text', function() {
       expect(dimensions.width).to.be.below(width);
     });
 
+
     it('should get bounding box of multi line label', function() {
 
       // given
@@ -832,6 +835,7 @@ describe('util - Text', function() {
       expect(dimensions).to.exist;
       expect(toFitBBox(dimensions, { width: 100, height: 40 })).to.be.true;
     });
+
   });
 
 });

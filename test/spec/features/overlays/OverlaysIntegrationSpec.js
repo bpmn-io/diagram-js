@@ -41,7 +41,6 @@ describe('features/overlay - integration', function() {
     canvas: { deferUpdate: false }
   }));
 
-
   beforeEach(inject(function(dragging) {
     dragging.setOptions({ manual: true });
   }));

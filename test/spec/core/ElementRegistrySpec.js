@@ -169,6 +169,7 @@ describe('core/ElementRegistry', function() {
       // then
       expect(elementRegistry.getGraphics(shape, true)).to.not.exist;
     }));
+
   });
 
 

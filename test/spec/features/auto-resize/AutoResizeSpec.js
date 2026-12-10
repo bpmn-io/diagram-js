@@ -596,7 +596,6 @@ describe('features/auto-resize', function() {
       ]
     }));
 
-
     beforeEach(inject(function(elementFactory, canvas) {
       rootShape = elementFactory.createRoot({
         id: 'root'
@@ -686,7 +685,6 @@ describe('features/auto-resize', function() {
         replaceModule
       ]
     }));
-
 
     beforeEach(inject(function(elementFactory, canvas) {
       rootShape = elementFactory.createRoot({

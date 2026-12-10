@@ -134,6 +134,7 @@ describe('features/grid-snapping', function() {
 
 
   describe('snapping', function() {
+
     var rootShape,
         rootShapeGfx,
         shape1,
@@ -830,6 +831,7 @@ describe('features/grid-snapping', function() {
         gridSnappingModule
       ]
     }));
+
 
     it('should expose gridSpacing', inject(function(gridSnapping) {
       expect(gridSnapping.getGridSpacing()).to.eql(SPACING);

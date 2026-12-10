@@ -194,7 +194,6 @@ describe('features/copy-paste', function() {
       canvas.addShape(hiddenContainedChild2, hiddenContainedParent);
     }));
 
-
     beforeEach(inject(function(dragging) {
       dragging.setOptions({ manual: true });
     }));

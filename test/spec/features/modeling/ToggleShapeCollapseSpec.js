@@ -115,6 +115,7 @@ describe('features/modeling - toggle collapsed', function() {
         // then
         expect(hiddenContainedSubChild.hidden).to.be.true;
       }));
+
     });
 
   });

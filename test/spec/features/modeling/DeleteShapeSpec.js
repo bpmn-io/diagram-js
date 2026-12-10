@@ -166,6 +166,7 @@ describe('features/modeling - #removeShape', function() {
 
     beforeEach(bootstrapDiagram({ modules: [ modelingModule, contextPadModule, selectionModule ] }));
 
+
     it('should close context pad on remove shape', inject(function(canvas, modeling, contextPad, selection) {
 
       // given

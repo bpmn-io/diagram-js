@@ -144,7 +144,6 @@ describe('Diagram', function() {
 
     describe('should expose diagram services', function() {
 
-
       it('via #get', function() {
 
         // when

@@ -19,7 +19,6 @@ function containment(element) {
 
 describe('features/modeling - move elements', function() {
 
-
   beforeEach(bootstrapDiagram({ modules: [ modelingModule ] }));
 
 
@@ -78,7 +77,6 @@ describe('features/modeling - move elements', function() {
 
     canvas.addConnection(connection, parentShape);
   }));
-
 
 
   describe('should move', function() {

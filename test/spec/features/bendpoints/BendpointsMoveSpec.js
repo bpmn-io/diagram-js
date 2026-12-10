@@ -355,6 +355,7 @@ describe('features/bendpoints - move', function() {
         expect(context).to.not.exist;
       })
     );
+
   });
 
 
@@ -483,7 +484,6 @@ describe('features/bendpoints - move', function() {
 
 
   describe('modeling', function() {
-
 
     it('should add bendpoint', inject(function(canvas, bendpointMove, dragging) {
 

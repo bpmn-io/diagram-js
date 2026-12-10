@@ -476,6 +476,7 @@ describe('features/dragging - Dragging', function() {
           expect(selected).to.eql([]);
         })
       );
+
     });
 
 
@@ -614,7 +615,6 @@ describe('features/dragging - error Handling', function() {
   beforeEach(inject(function(canvas) {
     canvas.addShape({ id: 'shape', x: 10, y: 10, width: 50, height: 50 });
   }));
-
 
   beforeEach(inject(function(dragging) {
     dragging.setOptions({ manual: true });

@@ -750,6 +750,7 @@ describe('command/CommandStack', function() {
         // then
         expect(commandStack.canUndo()).to.be.false;
       }));
+
     });
 
 
@@ -784,6 +785,7 @@ describe('command/CommandStack', function() {
         // then
         expect(commandStack.canRedo()).to.be.false;
       }));
+
     });
 
   });
@@ -815,6 +817,7 @@ describe('command/CommandStack', function() {
     }
 
     it('should clear on diagram.destroy', inject(verifyReset('diagram.destroy')));
+
 
     it('should clear on diagram.clear', inject(verifyReset('diagram.clear')));
 

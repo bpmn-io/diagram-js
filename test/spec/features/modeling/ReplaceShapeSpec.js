@@ -13,6 +13,7 @@ describe('features/modeling - replace shape', function() {
 
   beforeEach(bootstrapDiagram({ modules: [ modelingModule ] }));
 
+
   describe('same size', function() {
 
     var root, parent, child1, child2;
@@ -80,6 +81,7 @@ describe('features/modeling - replace shape', function() {
     }));
 
   });
+
 
   describe('hints', function() {
 

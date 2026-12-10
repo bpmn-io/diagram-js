@@ -10,7 +10,6 @@ import modelingModule from 'lib/features/modeling';
 
 describe('features/modeling - create label', function() {
 
-
   beforeEach(bootstrapDiagram({ modules: [ modelingModule ] }));
 
 

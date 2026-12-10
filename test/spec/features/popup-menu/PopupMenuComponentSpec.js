@@ -1669,6 +1669,7 @@ describe('features/popup-menu - <PopupMenu>', function() {
         expect(labels).to.include('List Issues');
       });
 
+
       it('should restore level view after clearing search', async function() {
 
         // given
@@ -2688,6 +2689,7 @@ describe('features/popup-menu - <PopupMenu>', function() {
       const controls = [ ...domQueryAll('.djs-popup-tab', container) ].map(e => e.getAttribute('aria-controls'));
       expect(controls).to.eql([ resultsId, resultsId ]);
     });
+
   });
 
 

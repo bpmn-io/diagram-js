@@ -133,6 +133,7 @@ describe('util/Elements', function() {
       expect(ids).to.eql([ 'shape4', 'connection3', 'connection2a', 'connection2b' ]);
     }));
 
+
     it('should return elements south of y', inject(function() {
 
       // given

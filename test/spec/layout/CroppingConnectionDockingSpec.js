@@ -91,6 +91,7 @@ describe('features/layout/CroppingConnectionDocking', function() {
 
   beforeEach(bootstrapDiagram({ modules: [ layoutModule ] }));
 
+
   describe('basics', function() {
 
     var topLeftShape,

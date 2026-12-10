@@ -17,7 +17,6 @@ import { forEach } from 'min-dash';
 
 describe('features/modeling - create elements', function() {
 
-
   beforeEach(bootstrapDiagram({ modules: [
     autoResizeModule,
     modelingModule

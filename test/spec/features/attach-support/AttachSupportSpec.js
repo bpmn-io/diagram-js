@@ -44,7 +44,6 @@ describe('features/attach-support', function() {
     ]
   }));
 
-
   beforeEach(inject(function(dragging) {
     dragging.setOptions({ manual: true });
   }));
@@ -2132,6 +2131,7 @@ describe('features/attach-support', function() {
         expect(newPosition).to.eql({ x: oldPosition.x + 20, y: oldPosition.y + 20 });
       }
     ));
+
   });
 
 });

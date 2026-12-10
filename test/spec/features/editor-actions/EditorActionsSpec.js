@@ -371,6 +371,7 @@ describe('feature/editor-actions - actions', function() {
       ]
     }));
 
+
     it('should trigger action', inject(function(keyboardMoveSelection, editorActions) {
 
       // given

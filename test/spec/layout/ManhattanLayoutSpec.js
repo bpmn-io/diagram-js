@@ -55,9 +55,12 @@ describe('layout/ManhattanLayout', function() {
 
       it('h:v (a)', expectConnectionWaypoints(a, b, 'h:v', waypoints));
 
+
       it('r:v (a)', expectConnectionWaypoints(a, b, 'r:v', waypoints));
 
+
       it('r:t (a)', expectConnectionWaypoints(a, b, 'r:t', waypoints));
+
 
       it('h:t (a)', expectConnectionWaypoints(a, b, 'h:t', waypoints));
 
@@ -77,11 +80,15 @@ describe('layout/ManhattanLayout', function() {
 
       it('v:h (b)', expectConnectionWaypoints(a, b, 'v:h', waypoints));
 
+
       it('b:h (b)', expectConnectionWaypoints(a, b, 'b:h', waypoints));
+
 
       it('b:l (b)', expectConnectionWaypoints(a, b, 'b:l', waypoints));
 
+
       it('v:l (b)', expectConnectionWaypoints(a, b, 'v:l', waypoints));
+
     });
 
 
@@ -98,11 +105,15 @@ describe('layout/ManhattanLayout', function() {
 
       it('h:h (a)', expectConnectionWaypoints(a, b, 'h:h', waypoints));
 
+
       it('r:h (a)', expectConnectionWaypoints(a, b, 'r:h', waypoints));
+
 
       it('r:l (a)', expectConnectionWaypoints(a, b, 'r:l', waypoints));
 
+
       it('h:l (a)', expectConnectionWaypoints(a, b, 'h:l', waypoints));
+
     });
 
 
@@ -119,7 +130,9 @@ describe('layout/ManhattanLayout', function() {
 
       it('h:r (b)', expectConnectionWaypoints(a, b, 'h:r', waypoints));
 
+
       it('r:r (b)', expectConnectionWaypoints(a, b, 'r:r', waypoints));
+
     });
 
 
@@ -136,7 +149,9 @@ describe('layout/ManhattanLayout', function() {
 
       it('l:h (c)', expectConnectionWaypoints(a, b, 'l:h', waypoints));
 
+
       it('l:l (c)', expectConnectionWaypoints(a, b, 'l:l', waypoints));
+
     });
 
 
@@ -154,7 +169,9 @@ describe('layout/ManhattanLayout', function() {
 
       it('t:h (a)', expectConnectionWaypoints(a, b, 't:h', waypoints));
 
+
       it('t:l (a)', expectConnectionWaypoints(a, b, 't:l', waypoints));
+
     });
 
 
@@ -172,7 +189,9 @@ describe('layout/ManhattanLayout', function() {
 
       it('h:b (b)', expectConnectionWaypoints(a, b, 'h:b', waypoints));
 
+
       it('r:b (b)', expectConnectionWaypoints(a, b, 'r:b', waypoints));
+
     });
 
 
@@ -189,6 +208,7 @@ describe('layout/ManhattanLayout', function() {
 
 
       it('l:r (a)', expectConnectionWaypoints(a, b, 'l:r', waypoints));
+
     });
 
 
@@ -205,6 +225,7 @@ describe('layout/ManhattanLayout', function() {
 
 
       it('t:b (b)', expectConnectionWaypoints(a, b, 't:b', waypoints));
+
     });
 
 

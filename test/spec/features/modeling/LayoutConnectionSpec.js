@@ -124,6 +124,7 @@ describe('features/modeling - layout connection', function() {
         { x: 350, y: 150, original: { x: 325, y: 125 } }
       ]);
     }));
+
   });
 
 

@@ -507,7 +507,6 @@ describe('navigation/zoomscroll', function() {
   });
 
 
-
   describe('handle wheel events / scale', function() {
 
     beforeEach(bootstrapDiagram({

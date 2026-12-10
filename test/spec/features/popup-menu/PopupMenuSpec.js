@@ -193,6 +193,7 @@ describe('features/popup-menu', function() {
         // then
         expect(isEmpty).to.be.false;
       }));
+
     });
 
   });
@@ -622,6 +623,7 @@ describe('features/popup-menu', function() {
       beforeEach(inject(function(popupMenu) {
         popupMenu.registerProvider('better-menu', betterMenuProvider);
       }));
+
 
       it('should open first menu', inject(function(popupMenu, eventBus) {
 
@@ -1141,6 +1143,7 @@ describe('features/popup-menu', function() {
       // then
       expect(isEmpty).to.be.true;
     }));
+
   });
 
 

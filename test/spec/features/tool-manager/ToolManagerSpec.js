@@ -22,6 +22,7 @@ describe('features/tool-manager', function() {
     dragging.setOptions({ manual: true });
   }));
 
+
   describe('basics', function() {
 
     it('should register a tool', inject(function(toolManager) {

@@ -267,6 +267,7 @@ describe('features/align-elements', function() {
         [ 0, 0 ]
       ));
 
+
       it('should align to the "right" around zero', testSuit(
         'right',
         [
@@ -275,6 +276,7 @@ describe('features/align-elements', function() {
         ],
         [ -100, -100 ]
       ));
+
 
       it('should align to the "center" around zero', testSuit(
         'center',
@@ -286,6 +288,7 @@ describe('features/align-elements', function() {
         [ -50, -50, -50 ]
       ));
 
+
       it('should align to the "top" around zero', testSuit(
         'top',
         [
@@ -295,6 +298,7 @@ describe('features/align-elements', function() {
         [ 0, 0 ]
       ));
 
+
       it('should align to the "bottom" around zero', testSuit(
         'bottom',
         [
@@ -303,6 +307,7 @@ describe('features/align-elements', function() {
         ],
         [ -100, -100 ]
       ));
+
 
       it('should align to the "middle" around zero', testSuit(
         'middle',
@@ -322,7 +327,6 @@ describe('features/align-elements', function() {
       beforeEach(bootstrapDiagram({
         modules: [ alignElementsModule, modelingModule, testRules ]
       }));
-
 
       beforeEach(function() {
         createShapes();
@@ -386,7 +390,9 @@ describe('features/align-elements', function() {
         expect(changedSpy).to.have.been.calledOnce;
         expectSameElements(changedSpy.firstCall.args[0], [ shape1, shape2 ]);
       }));
+
     });
+
   });
 
 });

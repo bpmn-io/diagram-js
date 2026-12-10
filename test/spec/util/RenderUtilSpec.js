@@ -183,5 +183,7 @@ describe('util/RenderUtil', function() {
         expect(output).to.eql(testCase.expected);
       });
     }
+
   });
+
 });

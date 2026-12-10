@@ -767,6 +767,7 @@ describe('features/create - Create', function() {
         // then
         expect(ctx.data.context.connectionPreviewGfx.parentNode).not.to.exist;
       }));
+
     });
 
 

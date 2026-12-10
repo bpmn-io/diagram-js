@@ -146,6 +146,7 @@ describe('features/modeling - create connection', function() {
         modeling.connect(helperSource, helperTarget, sourceConnection);
       }));
 
+
       it('execute', inject(function(modeling, elementRegistry) {
 
         // when

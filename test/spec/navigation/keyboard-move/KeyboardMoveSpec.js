@@ -159,6 +159,7 @@ describe('navigation/keyboard-move', function() {
 
           });
 
+
           describe('with shift', function() {
 
             var decisionTable = [

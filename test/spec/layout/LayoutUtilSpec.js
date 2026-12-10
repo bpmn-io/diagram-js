@@ -37,6 +37,7 @@ describe('layout/LayoutUtil', function() {
 
   });
 
+
   describe('#getOrientation', function() {
 
     // a rectangle 100,100 -> 200,200
@@ -173,6 +174,7 @@ describe('layout/LayoutUtil', function() {
         { x: 50, y: 100 }
       ]);
     });
+
   });
 
 });

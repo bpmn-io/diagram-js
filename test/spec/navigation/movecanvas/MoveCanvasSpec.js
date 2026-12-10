@@ -350,6 +350,7 @@ describe('navigation/movecanvas', function() {
       // then
       expect(moveCanvas.isActive()).to.be.false;
     }));
+
   });
 
 

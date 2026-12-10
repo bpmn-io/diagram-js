@@ -11,7 +11,6 @@ import {
 
 describe('resize/ResizeUtil', function() {
 
-
   describe('resizeBounds', function() {
 
     // given
@@ -210,6 +209,7 @@ describe('resize/ResizeUtil', function() {
       });
 
     });
+
   });
 
 

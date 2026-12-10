@@ -214,6 +214,7 @@ describe('features/move - Move', function() {
       expect(result).not.to.exist;
       expect(dragging.context()).not.to.exist;
     }));
+
   });
 
 

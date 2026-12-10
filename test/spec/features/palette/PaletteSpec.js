@@ -297,6 +297,7 @@ describe('features/palette', function() {
         // then
         expect(entries.entryA).to.not.exist;
       }));
+
     });
 
 
@@ -799,6 +800,7 @@ describe('features/palette', function() {
       expect(event.__handled).not.to.exist;
       expect(result).not.to.exist;
     }));
+
   });
 
 

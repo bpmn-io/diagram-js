@@ -254,6 +254,7 @@ describe('features/context-pad', function() {
         }));
 
       });
+
     });
 
 
@@ -1389,6 +1390,7 @@ describe('features/context-pad', function() {
 
     beforeEach(bootstrapDiagram({ modules: [ contextPadModule, providerModule ] }));
 
+
     it('should fire "contextPad.trigger"', inject(function(canvas, contextPad, eventBus) {
 
       // given
@@ -1502,6 +1504,7 @@ describe('features/context-pad', function() {
         };
       })();
     });
+
   });
 
 
@@ -1540,6 +1543,7 @@ describe('features/context-pad', function() {
 
       expect(injected).not.to.exist;
     }));
+
   });
 
 
@@ -1776,6 +1780,7 @@ describe('features/context-pad', function() {
         console.warn.restore();
       });
 
+
       it('should log deprecation warning', inject(function(canvas, contextPad) {
 
         // given
@@ -1791,6 +1796,7 @@ describe('features/context-pad', function() {
         expect(warnSpy.getCall(0).args[ 0 ]).to.be.instanceOf(Error);
         expect(warnSpy.getCall(0).args[ 0 ].message).to.match(/is deprecated/);
       }));
+
     });
 
   });

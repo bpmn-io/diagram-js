@@ -145,6 +145,7 @@ describe('features/modeling - remove connection', function() {
 
     }));
 
+
     it('should restore correct source/target', inject(function(modeling, elementRegistry, commandStack) {
 
       // given
@@ -176,6 +177,7 @@ describe('features/modeling - remove connection', function() {
       expect(childShape.outgoing).to.contain(connection);
       expect(childShape2.incoming).to.contain(connection);
     }));
+
   });
 
 });

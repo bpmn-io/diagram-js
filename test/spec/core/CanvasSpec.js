@@ -615,6 +615,7 @@ describe('core/Canvas', function() {
 
     beforeEach(createDiagram());
 
+
     it('should fire <shape.removed> event', inject(function(canvas, eventBus, elementRegistry) {
 
       // given
@@ -1119,6 +1120,7 @@ describe('core/Canvas', function() {
         ]);
       }));
 
+
       describe('visibility', function() {
 
         it('should hide by default', inject(function(canvas) {
@@ -1474,7 +1476,6 @@ describe('core/Canvas', function() {
         clock.restore();
       });
 
-
       beforeEach(createDiagram({
         canvas: {
           width: 300,
@@ -1651,6 +1652,7 @@ describe('core/Canvas', function() {
     });
 
   });
+
 
   describe('#scrollToElement', function() {
 
@@ -2169,6 +2171,7 @@ describe('core/Canvas', function() {
 
       }));
 
+
       it('should zoom fit-viewport / no scale up / center position', inject(function(canvas) {
 
         // given
@@ -2194,6 +2197,7 @@ describe('core/Canvas', function() {
 
       }));
 
+
       it('should zoom fit-viewport / scale horizontally / center position', inject(function(canvas) {
 
         // given
@@ -2216,6 +2220,7 @@ describe('core/Canvas', function() {
 
       }));
 
+
       it('should zoom fit-viewport / scale vertically / center position', inject(function(canvas) {
 
         // given
@@ -2237,6 +2242,7 @@ describe('core/Canvas', function() {
         });
 
       }));
+
 
       it('should zoom fit-viewport, negative coordinates', inject(function(canvas) {
 
@@ -2465,6 +2471,7 @@ describe('core/Canvas', function() {
           });
 
         }));
+
 
         it('should zoom in (2/3)', inject(function(canvas) {
 
@@ -3054,7 +3061,6 @@ describe('core/Canvas', function() {
         canvas.getLayer('foo', 20);
       }).to.throw(/layer <.*> already created at index <.*>/);
     }));
-
 
   });
 

@@ -33,7 +33,9 @@ describe('features/distribute-elements', function() {
     modules: [ distributeElementsModule, modelingModule ]
   }));
 
+
   describe('methods', function() {
+
     var s1 = {
           id: 's1',
           x: -200,
@@ -149,6 +151,7 @@ describe('features/distribute-elements', function() {
 
 
   describe('integration', function() {
+
     var rootShape, shape1, shape2, shape3, shape4, shape5, shapeBig;
 
     function createShapes() {
@@ -274,7 +277,6 @@ describe('features/distribute-elements', function() {
         modules: [ distributeElementsModule, modelingModule, testRules ]
       }));
 
-
       beforeEach(function() {
         createShapes();
 
@@ -339,7 +341,9 @@ describe('features/distribute-elements', function() {
         expect(changedSpy).to.have.been.calledOnce;
         expectSameElements(changedSpy.firstCall.args[0], [ shape2 ]);
       }));
+
     });
+
   });
 
 });

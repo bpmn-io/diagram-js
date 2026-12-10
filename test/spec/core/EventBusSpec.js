@@ -312,6 +312,7 @@ describe('core/EventBus', function() {
 
 
   describe('passing context', function() {
+
     function Dog() {}
 
     Dog.prototype.bark = function(msg) {

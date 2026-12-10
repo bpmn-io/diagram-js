@@ -357,6 +357,7 @@ describe('features/move - MovePreview', function() {
 
     });
 
+
     describe('frame elements', function() {
 
       var frameShape;

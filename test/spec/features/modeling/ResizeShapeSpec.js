@@ -250,6 +250,7 @@ describe('features/modeling - resize shape', function() {
           .to.throw('width and height cannot be less than 10px');
       }));
 
+
     it('should allow providing minimum bounds for shape resize',
       inject(function(modeling) {
 
@@ -274,6 +275,7 @@ describe('features/modeling - resize shape', function() {
         expect(label.height).to.equal(12);
       }));
 
+
     it('should not allow shape resize if not provided minimum bounds',
       inject(function(modeling) {
 
@@ -296,6 +298,7 @@ describe('features/modeling - resize shape', function() {
       }));
 
   });
+
 
   describe('connections', function() {
 
@@ -446,6 +449,7 @@ describe('features/modeling - resize shape', function() {
           ]);
         }
       ));
+
     });
 
   });
@@ -673,7 +677,5 @@ describe('features/modeling - resize shape', function() {
     }));
 
   });
-
-
 
 });

@@ -638,6 +638,7 @@ describe('features/auto-place', function() {
             200
           ));
 
+
           it('direction n, reference start', expectConnectedTargetDistance(
             { x: 50, y: -150 },
             { direction: 'n', reference: 'start' },

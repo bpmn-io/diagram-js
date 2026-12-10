@@ -79,6 +79,7 @@ describe('features/snapping - SnapUtil', function() {
       // then
       expect(children).to.have.length(0);
     });
+
   });
 
 });

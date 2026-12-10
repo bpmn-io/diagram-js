@@ -47,6 +47,7 @@ describe('i18n - translate', function() {
 
     beforeEach(bootstrapDiagram({ modules: [ translateModule, customTranslateModule ] }));
 
+
     it('should override translate', inject(function(translate) {
       expect(translate('Remove')).to.eql('Eliminar');
     }));

@@ -508,6 +508,7 @@ describe('command/CommandInterceptor', function() {
       commandStack.registerHandler('bark', ComplexCommand);
     }));
 
+
     it('should pass context -> WITHOUT unwrap', inject(function(commandStack, eventBus) {
       var interceptor = new TestInterceptor(eventBus);
 

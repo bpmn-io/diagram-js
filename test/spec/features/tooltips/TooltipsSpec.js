@@ -109,6 +109,7 @@ describe('features/tooltips', function() {
 
   });
 
+
   describe('#remove', function() {
 
     beforeEach(bootstrapDiagram({ modules: [ tooltipsModule ] }));

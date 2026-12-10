@@ -5,7 +5,6 @@ import IdGenerator from 'lib/util/IdGenerator';
 
 describe('util/IdGenerator', function() {
 
-
   it('should configure with prefix', function() {
 
     // when

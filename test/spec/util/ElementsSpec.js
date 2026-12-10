@@ -293,6 +293,7 @@ describe('util/Elements', function() {
       });
     });
 
+
     it('should return bbox for connection', function() {
 
       // given
@@ -309,6 +310,7 @@ describe('util/Elements', function() {
         width:  10
       });
     });
+
 
     it('should return bbox for elements', function() {
 
@@ -327,6 +329,7 @@ describe('util/Elements', function() {
       });
     });
 
+
     it('should return bbox for elements at negative x,y', function() {
 
       // given
@@ -343,6 +346,7 @@ describe('util/Elements', function() {
         width:  170
       });
     });
+
 
     it('should return bbox for elements with a connection at the bbox border', function() {
 
@@ -475,6 +479,5 @@ describe('util/Elements', function() {
     });
 
   });
-
 
 });

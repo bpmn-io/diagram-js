@@ -14,7 +14,6 @@ import modelingModule from 'lib/features/modeling';
 
 describe('features/modeling - append shape', function() {
 
-
   beforeEach(bootstrapDiagram({ modules: [ modelingModule ] }));
 
 
