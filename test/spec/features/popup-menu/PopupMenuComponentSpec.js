@@ -9,7 +9,8 @@ import { expectToBeAccessible } from '@bpmn-io/a11y';
 
 import {
   act,
-  fireEvent
+  fireEvent,
+  getByRole
 } from '@testing-library/preact';
 
 import PopupMenuComponent from 'lib/features/popup-menu/PopupMenuComponent';
@@ -1717,6 +1718,29 @@ describe('features/popup-menu - <PopupMenu>', function() {
 
       // then
       expect(searchInput.getAttribute('aria-label')).to.eql('Search');
+    });
+
+
+    it('should describe each option with its group name', async function() {
+      const entries = [
+        { id: 'a', label: 'Shared entry', group: { id: 'a', name: 'Group A' } },
+        { id: 'b', label: 'Shared entry', group: { id: 'b', name: 'Group B' } },
+        { id: 'ungrouped', label: 'Ungrouped entry' }
+      ];
+
+      await createPopupMenu({ container, entries });
+
+      expect(getByRole(container, 'option', {
+        name: 'Shared entry',
+        description: 'Group A'
+      }).dataset.id).to.eql('a');
+      expect(getByRole(container, 'option', {
+        name: 'Shared entry',
+        description: 'Group B'
+      }).dataset.id).to.eql('b');
+      expect(getByRole(container, 'option', {
+        name: 'Ungrouped entry'
+      }).getAttribute('aria-describedby')).to.be.null;
     });
 
 
