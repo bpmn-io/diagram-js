@@ -1,6 +1,5 @@
 import { expect } from 'chai';
 import { spy } from 'sinon';
-
 import {
   bootstrapDiagram,
   inject
@@ -251,7 +250,31 @@ describe('features/connect', function() {
   });
 
 
+
   describe('markers', function() {
+
+    it('should NOT add connect markers to labels', inject(
+      function(connect, dragging, canvas, modeling) {
+
+        // given
+        var label = modeling.createLabel(shape2, { x: 520, y: 220 });
+
+        // when
+        connect.start(canvasEvent({ x: 0, y: 0 }), shape1);
+
+        dragging.move(canvasEvent({ x: 40, y: 30 }));
+
+        dragging.hover(canvasEvent(
+          { x: 520, y: 220 },
+          { element: label }
+        ));
+
+        // then
+        expect(canvas.hasMarker(label, 'connect-ok')).to.be.false;
+        expect(canvas.hasMarker(label, 'connect-not-ok')).to.be.false;
+      }
+    ));
+
 
     it('should add connect-ok marker', inject(function(connect, dragging, canvas) {
 
@@ -318,6 +341,7 @@ describe('features/connect', function() {
     }));
 
   });
+
 
 
   describe('connection preview', function() {
