@@ -6,7 +6,7 @@ All notable changes to [diagram-js](https://github.com/bpmn-io/diagram-js) are d
 
 _**Note:** Yet to be released changes appear here._
 
-* `FEAT`: support number and boolean replacements in `translate`
+* `FEAT`: support number and boolean replacements in `translate` ([#1143](https://github.com/bpmn-io/diagram-js/pull/1143))
 
 ## 15.30.1
 
