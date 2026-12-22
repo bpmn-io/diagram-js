@@ -36,6 +36,23 @@ describe('i18n - translate', function() {
     }));
 
 
+    it('should handle undefined replacement', inject(function(translate) {
+      expect(translate('FOO {bar}!', { bar: undefined })).to.eql('FOO {bar}!');
+    }));
+
+
+    it('should handle null replacement', inject(function(translate) {
+      expect(translate('FOO {bar}!', { bar: null })).to.eql('FOO {bar}!');
+    }));
+
+
+    it('should replace falsy values', inject(function(translate) {
+      expect(translate('{count} results', { count: 0 })).to.eql('0 results');
+      expect(translate('FOO {bar}!', { bar: '' })).to.eql('FOO !');
+      expect(translate('FOO {bar}!', { bar: false })).to.eql('FOO false!');
+    }));
+
+
     it('should NOT escape', inject(function(translate) {
       expect(translate('<div />')).to.eql('<div />');
     }));
