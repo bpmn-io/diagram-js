@@ -6,7 +6,10 @@ All notable changes to [diagram-js](https://github.com/bpmn-io/diagram-js) are d
 
 _**Note:** Yet to be released changes appear here._
 
+## 15.31.0
+
 * `FEAT`: support number and boolean replacements in `translate` ([#1143](https://github.com/bpmn-io/diagram-js/pull/1143))
+* `FIX`: expose `Injector` eagerly before module initialization ([#1133](https://github.com/bpmn-io/diagram-js/pull/1133))
 
 ## 15.30.1
 
