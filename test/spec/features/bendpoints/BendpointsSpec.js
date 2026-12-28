@@ -582,6 +582,66 @@ describe('features/bendpoints', function() {
     ));
 
 
+    it('should keep container on element updated ID', inject(
+      function(bendpoints, canvas, elementRegistry) {
+
+        // given
+        var layer = canvas.getLayer('overlays');
+
+        var bendpointContainer = bendpoints.addHandles(connection);
+
+        // when
+        elementRegistry.updateId(connection, 'foo');
+
+        // then
+        expect(bendpoints.getBendpointsContainer(connection)).to.equal(bendpointContainer);
+        expect(bendpoints.addHandles(connection)).to.equal(bendpointContainer);
+
+        expect(domQueryAll('.djs-bendpoints', layer)).to.have.length(1);
+      }
+    ));
+
+
+    it('should remove container on connection removed', inject(
+      function(bendpoints, canvas) {
+
+        // given
+        var layer = canvas.getLayer('overlays');
+
+        bendpoints.addHandles(connection);
+
+        // when
+        canvas.removeConnection(connection);
+
+        // then
+        expect(bendpoints.getBendpointsContainer(connection)).not.to.exist;
+        expect(domQueryAll('.djs-bendpoints', layer)).to.have.length(0);
+      }
+    ));
+
+
+    it('should re-create container on connection removed and re-added', inject(
+      function(bendpoints, canvas) {
+
+        // given
+        var layer = canvas.getLayer('overlays');
+
+        var oldContainer = bendpoints.addHandles(connection);
+
+        canvas.removeConnection(connection);
+        canvas.addConnection(connection, rootShape);
+
+        // when
+        var newContainer = bendpoints.addHandles(connection);
+
+        // then
+        expect(newContainer).not.to.equal(oldContainer);
+        expect(newContainer.parentNode).to.equal(layer);
+        expect(domQueryAll('.djs-bendpoint', newContainer)).to.have.length(4);
+      }
+    ));
+
+
     it('should NOT show floating bendpoint before it got positioned', inject(
       function(eventBus, canvas, elementRegistry) {
 
